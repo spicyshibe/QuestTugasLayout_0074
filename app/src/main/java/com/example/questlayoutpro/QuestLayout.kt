@@ -79,14 +79,15 @@ fun cardwidget(
                     modifier = Modifier.padding(top = 5.dp)
                 )
 
-                Image(
-                    painter = painterResource(id = secImageRes),
-                    contentDescription = null,
-                    modifier = Modifier
-                        .size(100.dp)
-                        .padding(5.dp)
-                )
             }
+            Spacer(modifier = Modifier.weight(1f))
+            Image(
+                painter = painterResource(id = secImageRes),
+                contentDescription = null,
+                modifier = Modifier
+                    .size(100.dp)
+                    .padding(5.dp)
+            )
 
         }
 
@@ -117,32 +118,37 @@ fun MainLayout(modifier: Modifier) {
             imageRes = R.drawable.romli,
             nameRes = R.string.nama1,
             phoneNumRes = R.string.phone1,
-            addressRes = R.string.alamat1
+            addressRes = R.string.alamat1,
+            secImageRes = R.drawable.romli
         )
         cardwidget(
             imageRes = R.drawable.agus,
             nameRes = R.string.nama2,
             phoneNumRes = R.string.phone2,
-            addressRes = R.string.alamat2
+            addressRes = R.string.alamat2,
+            secImageRes = R.drawable.agus
         )
         cardwidget(
             imageRes = R.drawable.nasmi,
             nameRes = R.string.nama3,
             phoneNumRes = R.string.phone3,
-            addressRes = R.string.alamat3
+            addressRes = R.string.alamat3,
+            secImageRes = R.drawable.nasmi
 
         )
         cardwidget(
             imageRes = R.drawable.aji,
             nameRes = R.string.nama4,
             phoneNumRes = R.string.phone4,
-            addressRes = R.string.alamat4
+            addressRes = R.string.alamat4,
+            secImageRes = R.drawable.aji
         )
         cardwidget(
             imageRes = R.drawable.imron,
             nameRes = R.string.nama5,
             phoneNumRes = R.string.phone5,
-            addressRes = R.string.alamat5
+            addressRes = R.string.alamat5,
+            secImageRes = R.drawable.imron
         )
 
         Box(
