@@ -41,7 +41,7 @@ fun cardwidget(
         modifier = Modifier
             .fillMaxWidth()
             .padding(12.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White)
+        colors = CardDefaults.cardColors(containerColor = Color.DarkGray)
     ) {
         Row(modifier = Modifier.padding(12.dp)) {
             Image(
@@ -85,7 +85,7 @@ fun cardwidget(
 }
 
 @Composable
-fun MainLayout(){
+fun MainLayout(modifier: Modifier) {
     Column(
         modifier = Modifier
             .padding(top = 100.dp)
