@@ -63,18 +63,18 @@ fun cardwidget(
                 Spacer(modifier = Modifier.width(8.dp))
                 Text(
                     text = stringResource(id = phoneNumRes),
-                    fontSize = 10.sp,
+                    fontSize = 15.sp,
                     fontFamily = FontFamily.SansSerif,
                     color = Color.White,
-                    modifier = Modifier.padding(top = 15.dp)
+                    modifier = Modifier.padding(top = 10.dp)
                 )
                 Spacer(modifier = Modifier.width(8.dp))
                 Text(
                     text = stringResource(id = addressRes),
-                    fontSize = 10.sp,
+                    fontSize = 12.sp,
                     fontFamily = FontFamily.SansSerif,
                     color = Color.White,
-                    modifier = Modifier.padding(top = 15.dp)
+                    modifier = Modifier.padding(top = 10.dp)
                 )
             }
 
