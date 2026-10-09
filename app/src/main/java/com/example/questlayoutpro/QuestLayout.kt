@@ -37,6 +37,15 @@ fun cardwidget(
             .padding(12.dp),
         colors = CardDefaults.cardColors(containerColor = Color.White)
     ) {
+        Row(modifier = Modifier.padding(12.dp)) {
+            Image(
+                painter = painterResource(id = imageRes),
+                contentDescription = null,
+                modifier = Modifier
+                    .size(100.dp)
+                    .padding(5.dp)
+            )
+        }
 
     }
 
