@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">QuestLayout Pro</string>
+    <string name="prodi">Teknologi Informasi</string>
+    <string name="univ">Universitas Muhammadiyah Yogyakarta</string>
+    <string name="nama1">Romli Maryadi</string>
+    <string name="nama2">Agus Amnesia</string>
+    <string name="nama3">Nasmi srilanka</string>
+    <string name="nama4">Aji Amerika</string>
+    <string name="nama5">Imron Maulana</string>
+    <string name="alamat1">Turi</string>
+    <string name="alamat2">Ciledug</string>
+    <string name="alamat3">Kamboja</string>
+    <string name="alamat4">Los Santos</string>
+    <string name="alamat5">Majalengka</string>
+    <string name="copy">Copyright, 2026</string>
 </resources>
