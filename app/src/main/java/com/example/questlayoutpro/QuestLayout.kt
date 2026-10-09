@@ -128,7 +128,12 @@ fun MainLayout(modifier: Modifier) {
             phoneNumRes = R.string.phone4,
             addressRes = R.string.alamat4
         )
-
+        cardwidget(
+            imageRes = R.drawable.imron,
+            nameRes = R.string.nama5,
+            phoneNumRes = R.string.phone5,
+            addressRes = R.string.alamat5
+        )
 
 
 
