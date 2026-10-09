@@ -115,6 +115,13 @@ fun MainLayout(modifier: Modifier) {
             phoneNumRes = R.string.phone2,
             addressRes = R.string.alamat2
         )
+        cardwidget(
+            imageRes = R.drawable.nasmi,
+            nameRes = R.string.nama3,
+            phoneNumRes = R.string.phone3,
+            addressRes = R.string.alamat3
+
+        )
 
 
 
