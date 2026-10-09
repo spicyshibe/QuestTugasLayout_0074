@@ -102,6 +102,13 @@ fun MainLayout(){
             stringResource(id = R.string.univ),
             fontSize = 20.sp,
         )
+        Spacer(modifier = Modifier.width(10.dp))
+        cardwidget(
+            imageRes = R.drawable.romli,
+            nameRes = R.string.nama1,
+            phoneNumRes = R.string.phone1,
+            addressRes = R.string.alamat1
+        )
 
 
 
