@@ -12,5 +12,10 @@
     <string name="alamat3">Kamboja</string>
     <string name="alamat4">Los Santos</string>
     <string name="alamat5">Majalengka</string>
+    <string name="phone1">08123456789</string>
+    <string name="phone2">08123456789</string>
+    <string name="phone3">08123456789</string>
+    <string name="phone4">08123456789</string>
+    <string name="phone5">08123456789</string>
     <string name="copy">Copyright, 2026</string>
 </resources>
