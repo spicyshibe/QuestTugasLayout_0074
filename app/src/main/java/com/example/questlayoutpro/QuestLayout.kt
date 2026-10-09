@@ -40,10 +40,10 @@ fun cardwidget(
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(12.dp),
+            .padding(10.dp),
         colors = CardDefaults.cardColors(containerColor = Color.DarkGray)
     ) {
-        Row(modifier = Modifier.padding(12.dp)) {
+        Row(modifier = Modifier.padding(10.dp)) {
             Image(
                 painter = painterResource(id = imageRes),
                 contentDescription = null,
@@ -51,30 +51,30 @@ fun cardwidget(
                     .size(100.dp)
                     .padding(5.dp)
             )
-            Spacer(modifier = Modifier.width(30.dp))
+            Spacer(modifier = Modifier.width(10.dp))
             Column {
                 Text(
                     text = stringResource(id = nameRes),
                     fontSize = 30.sp,
                     fontFamily = FontFamily.Cursive,
                     color = Color.White,
-                    modifier = Modifier.padding(top = 15.dp)
+                    modifier = Modifier.padding(top = 8.dp)
                 )
-                Spacer(modifier = Modifier.width(8.dp))
+
                 Text(
                     text = stringResource(id = phoneNumRes),
                     fontSize = 15.sp,
                     fontFamily = FontFamily.SansSerif,
                     color = Color.Blue,
-                    modifier = Modifier.padding(top = 10.dp)
+                    modifier = Modifier.padding(top = 5.dp)
                 )
-                Spacer(modifier = Modifier.width(8.dp))
+
                 Text(
                     text = stringResource(id = addressRes),
                     fontSize = 12.sp,
                     fontFamily = FontFamily.SansSerif,
                     color = Color.Yellow,
-                    modifier = Modifier.padding(top = 10.dp)
+                    modifier = Modifier.padding(top = 5.dp)
                 )
             }
 
