@@ -3,6 +3,7 @@ package com.example.questlayoutpro
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -135,8 +136,16 @@ fun MainLayout(modifier: Modifier) {
             addressRes = R.string.alamat5
         )
 
-
-
+        Box(
+            modifier = Modifier.fillMaxSize()
+        ) {
+            Text(
+                stringResource(id = R.string.copy),
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(bottom = 50.dp)
+            )
+        }
 
     }
 }
