@@ -97,6 +97,12 @@ fun MainLayout(){
             fontSize = 35.sp,
             fontWeight = FontWeight.Bold
         )
+        Spacer(modifier = Modifier.width(10.dp))
+        Text(
+            stringResource(id = R.string.univ),
+            fontSize = 20.sp,
+        )
+
 
 
     }
