@@ -32,6 +32,7 @@ import androidx.compose.ui.unit.sp
 
 fun cardwidget(
     @DrawableRes imageRes: Int,
+    @DrawableRes secImageRes: Int,
     @StringRes nameRes: Int,
     @StringRes phoneNumRes: Int,
     @StringRes addressRes: Int,
@@ -76,6 +77,14 @@ fun cardwidget(
                     fontFamily = FontFamily.SansSerif,
                     color = Color.Yellow,
                     modifier = Modifier.padding(top = 5.dp)
+                )
+
+                Image(
+                    painter = painterResource(id = secImageRes),
+                    contentDescription = null,
+                    modifier = Modifier
+                        .size(100.dp)
+                        .padding(5.dp)
                 )
             }
 
