@@ -1,5 +1,7 @@
 package com.example.questlayoutpro
 
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -21,6 +23,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun cardwidget(modifier: Modifier = Modifier){
+fun cardwidget(
+    @DrawableRes imageRes: Int,
+    @StringRes nameRes: Int,
+    @StringRes addressRes: Int,
+    modifier: Modifier = Modifier
+){
+
 
 }
